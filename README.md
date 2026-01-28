@@ -140,6 +140,12 @@ uv sync
 uvicorn app.main:app --reload
 ```
 
+or 
+
+```bash
+python -m uvicorn app.main:app --reload
+```
+
 The application will start on: **http://localhost:8000**
 
 ---
