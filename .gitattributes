@@ -7,11 +7,9 @@
 .python-version text eol=lf
 config.yaml text eol=lf
 requirements.txt text eol=lf
-
 # Binary files (no line-ending conversion or diffing)
-*.pth binary
+*.pth filter=lfs diff=lfs merge=lfs -text
 *.json binary
-
 # Git LFS tracked files
 *.safetensors filter=lfs diff=lfs merge=lfs -text
 backend/models/image_model/EfficientnetV2_model.pth filter=lfs diff=lfs merge=lfs -text

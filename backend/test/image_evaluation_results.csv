@@ -1,0 +1,21 @@
+file,expected,predicted,confidence,real_probability,fake_probability,correct
+00007.jpg,Real,Real,100.0,0.999996,4e-06,True
+00136.jpg,Real,Real,99.97,0.999701,0.000299,True
+00389.jpg,Real,Real,99.97,0.999714,0.000286,True
+00650.jpg,Real,Real,53.61,0.536078,0.463922,True
+00735.jpg,Real,Real,99.09,0.990895,0.009105,True
+05K9W3BMWJ.jpg,Real,Fake,86.69,0.133121,0.866879,False
+1 (1038).jpg,Real,Real,100.0,0.999983,1.7e-05,True
+1 (1090).jpg,Real,Real,100.0,1.0,0.0,True
+1 (1139).jpg,Real,Real,100.0,0.99997,3e-05,True
+1 (1875).jpg,Real,Real,100.0,0.999972,2.8e-05,True
+1 (1971).jpg,Real,Real,99.87,0.998728,0.001272,True
+02BUIANKWL.jpg,Fake,Fake,85.82,0.141806,0.858194,True
+07YTY7XKZW.jpg,Fake,Real,91.86,0.918572,0.081428,False
+0APCJNS8FF.jpg,Fake,Fake,99.99,7.2e-05,0.999928,True
+0DCB2Z1XCD.jpg,Fake,Fake,89.12,0.10881,0.89119,True
+seed300028.png,Fake,Fake,99.95,0.000501,0.999499,True
+seed300067.png,Fake,Fake,100.0,1e-06,0.999999,True
+seed300238.png,Fake,Fake,100.0,0.0,1.0,True
+seed300278.png,Fake,Fake,99.99,7.3e-05,0.999927,True
+seed300434.png,Fake,Fake,100.0,0.0,1.0,True

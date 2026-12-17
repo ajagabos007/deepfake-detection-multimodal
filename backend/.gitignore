@@ -16,3 +16,15 @@ wheels/
 
 
 backend/app/gradio_app.py
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
